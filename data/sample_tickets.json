@@ -1,0 +1,122 @@
+[
+  {
+    "body": "Hi, I just checked my bank statement and I was charged twice for the Pro plan this month \u2014 $29 on the 1st and again on the 3rd. Please refund the duplicate charge. Thanks!",
+    "channel": "email",
+    "created_at": "2026-12-05T08:12:00",
+    "customer": "Maya R.",
+    "id": "T-1001",
+    "subject": "Charged twice for my subscription this month"
+  },
+  {
+    "body": "URGENT!! Our entire checkout page is DOWN and nobody on my team can log in. Customers cannot place orders and we are losing sales every minute. This needs fixing IMMEDIATELY!",
+    "channel": "chat",
+    "created_at": "2026-12-05T08:31:00",
+    "customer": "Daniel K.",
+    "id": "T-1002",
+    "subject": "URGENT: Whole team locked out, checkout is down"
+  },
+  {
+    "body": "Hello! I got a new work email and I would like to update the email address linked to my account. Could you point me to where I do that? No rush at all.",
+    "channel": "email",
+    "created_at": "2026-12-05T09:02:00",
+    "customer": "Priya S.",
+    "id": "T-1003",
+    "subject": "How do I change the email on my account?"
+  },
+  {
+    "body": "My order shipped last week but the tracking page has said 'in transit' for 6 days with no update. It was supposed to arrive on Tuesday. Can you check where it is?",
+    "channel": "email",
+    "created_at": "2026-12-05T09:20:00",
+    "customer": "Tom W.",
+    "id": "T-1004",
+    "subject": "Package stuck in transit for 6 days"
+  },
+  {
+    "body": "Since the latest update the app crashes whenever I tap Settings. I have reinstalled it twice and it still crashes. I am on iOS 18, iPhone 15. Pretty frustrating.",
+    "channel": "chat",
+    "created_at": "2026-12-05T09:44:00",
+    "customer": "Aisha B.",
+    "id": "T-1005",
+    "subject": "App crashes every time I open Settings"
+  },
+  {
+    "body": "Our invoice for November shows $149 but our plan is $99 a month. Did the price change, or is this a billing error? We need the corrected invoice for our finance team.",
+    "channel": "email",
+    "created_at": "2026-12-05T10:05:00",
+    "customer": "Carlos M.",
+    "id": "T-1006",
+    "subject": "Invoice for last month shows the wrong amount"
+  },
+  {
+    "body": "I requested a password reset three times and the email never arrives, not even in spam. I am completely locked out of my account. Please help, I need access today for a deadline.",
+    "channel": "email",
+    "created_at": "2026-12-05T10:18:00",
+    "customer": "Elena V.",
+    "id": "T-1007",
+    "subject": "Cannot reset my password \u2014 reset link never arrives"
+  },
+  {
+    "body": "Love the product! One small idea \u2014 a dark mode option for the dashboard would be great for late-night work. Not urgent, just thought I would suggest it.",
+    "channel": "email",
+    "created_at": "2026-12-05T10:40:00",
+    "customer": "Noah L.",
+    "id": "T-1008",
+    "subject": "Feature request: dark mode for the dashboard"
+  },
+  {
+    "body": "I tried to pay my invoice and got an error saying the payment failed, but my bank shows the money has gone out. I am really worried \u2014 has the payment gone through or not? Please check urgently.",
+    "channel": "chat",
+    "created_at": "2026-12-05T11:02:00",
+    "customer": "Fatima H.",
+    "id": "T-1009",
+    "subject": "Payment failed but money left my account"
+  },
+  {
+    "body": "I ordered the blue wireless headphones but received the black wired ones instead. The box says the right order number. How do I get the correct item sent out?",
+    "channel": "email",
+    "created_at": "2026-12-05T11:25:00",
+    "customer": "Grace T.",
+    "id": "T-1010",
+    "subject": "Wrong item delivered"
+  },
+  {
+    "body": "When I click Export on the reports page I get a 500 error every time. It worked fine last week. Other pages load normally. The export is how we send weekly numbers to our manager.",
+    "channel": "email",
+    "created_at": "2026-12-05T11:47:00",
+    "customer": "Omar D.",
+    "id": "T-1011",
+    "subject": "Export button returns a 500 error"
+  },
+  {
+    "body": "Hi team, I would like to close my account and have my personal data deleted, please. I have already cancelled my subscription. Could you confirm once this is done?",
+    "channel": "email",
+    "created_at": "2026-12-05T12:10:00",
+    "customer": "Sofia P.",
+    "id": "T-1012",
+    "subject": "Please close my account and delete my data"
+  },
+  {
+    "body": "I synced this morning and ALL of my projects have disappeared. Years of work, just gone. This is a disaster \u2014 please tell me the data can be recovered. I am panicking.",
+    "channel": "chat",
+    "created_at": "2026-12-05T12:33:00",
+    "customer": "James C.",
+    "id": "T-1013",
+    "subject": "Data missing after sync \u2014 all my projects are gone"
+  },
+  {
+    "body": "Hi! I run a small nonprofit and we are looking at your Team plan for 8 people. Do you have any nonprofit or education pricing? Happy to share proof of status.",
+    "channel": "email",
+    "created_at": "2026-12-05T12:55:00",
+    "customer": "Liam O.",
+    "id": "T-1014",
+    "subject": "Do you offer discounts for nonprofits?"
+  },
+  {
+    "body": "My authenticator app codes keep being rejected when I try to sign in, even though the time on my phone is correct. I can still get in with a backup code, but I would like 2FA fixed.",
+    "channel": "email",
+    "created_at": "2026-12-05T13:14:00",
+    "customer": "Zara N.",
+    "id": "T-1015",
+    "subject": "Two-factor authentication codes not working"
+  }
+]
