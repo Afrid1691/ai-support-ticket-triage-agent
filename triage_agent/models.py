@@ -71,6 +71,55 @@ class Ticket:
 
 
 @dataclass
+class DraftReply:
+    """A reply drafted for one ticket, held for human review.
+
+    ``status`` moves pending -> approved / rejected, and approved ->
+    sent. Nothing is ever marked sent without an approve action first.
+    """
+
+    ticket_id: str
+    category: Category
+    urgency: Urgency
+    text: str
+    status: str = "pending"  # pending | approved | rejected | sent
+    edited: bool = False
+    decision_reason: str = ""
+    decided_by: str = ""
+    decided_at: str = ""
+    sent_at: str = ""
+
+    def to_dict(self) -> dict:
+        return {
+            "ticket_id": self.ticket_id,
+            "category": self.category.value,
+            "urgency": self.urgency.value,
+            "text": self.text,
+            "status": self.status,
+            "edited": self.edited,
+            "decision_reason": self.decision_reason,
+            "decided_by": self.decided_by,
+            "decided_at": self.decided_at,
+            "sent_at": self.sent_at,
+        }
+
+    @classmethod
+    def from_dict(cls, data: dict) -> "DraftReply":
+        return cls(
+            ticket_id=str(data["ticket_id"]),
+            category=Category(data["category"]),
+            urgency=Urgency(data["urgency"]),
+            text=str(data["text"]),
+            status=str(data.get("status", "pending")),
+            edited=bool(data.get("edited", False)),
+            decision_reason=str(data.get("decision_reason", "")),
+            decided_by=str(data.get("decided_by", "")),
+            decided_at=str(data.get("decided_at", "")),
+            sent_at=str(data.get("sent_at", "")),
+        )
+
+
+@dataclass
 class TriageResult:
     """What the pipeline decided about one ticket."""
 
@@ -81,6 +130,7 @@ class TriageResult:
     urgency: Urgency
     urgency_reasons: list[str]
     demo: bool = True
+    draft: DraftReply | None = None
 
     def to_dict(self) -> dict:
         return {
@@ -91,4 +141,5 @@ class TriageResult:
             "urgency": self.urgency.value,
             "urgency_reasons": self.urgency_reasons,
             "demo": self.demo,
+            "draft": self.draft.to_dict() if self.draft else None,
         }
