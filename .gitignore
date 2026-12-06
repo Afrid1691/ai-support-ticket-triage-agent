@@ -11,3 +11,4 @@ dist/
 build/
 .DS_Store
 audit_log.jsonl
+review_state.json

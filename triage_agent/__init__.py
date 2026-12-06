@@ -10,14 +10,20 @@ classifier; no API key needed.
 
 from .audit import AuditLog
 from .classifier import classify_ticket, score_urgency
-from .models import Category, Ticket, TriageResult, Urgency
+from .knowledge_base import draft_reply
+from .models import Category, DraftReply, Ticket, TriageResult, Urgency
+from .review import ReviewError, ReviewStore
 
 __all__ = [
     "AuditLog",
     "Category",
+    "DraftReply",
+    "ReviewError",
+    "ReviewStore",
     "Ticket",
     "TriageResult",
     "Urgency",
     "classify_ticket",
+    "draft_reply",
     "score_urgency",
 ]
